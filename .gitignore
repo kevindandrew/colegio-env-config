@@ -60,3 +60,6 @@ report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 
 # Prisma Client generado
 /src/generated
+
+# Respaldos de variables de entorno
+.env.backup
